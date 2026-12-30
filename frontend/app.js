@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:8000/api";
+const API_BASE = "https://ai-integration-pafn.onrender.com/api";
 const CATEGORIES = ["All", "Electronics", "Fashion", "Home", "Appliances", "Accessories"];
 const PAGE_SIZE = 12;
 const CART_KEY = "shopwise-cart-v1";
