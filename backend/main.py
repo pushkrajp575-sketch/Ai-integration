@@ -25,10 +25,15 @@ logger = logging.getLogger(__name__)
 app = FastAPI(title="Shopwise Store API", version="1.0.0")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=FRONTEND_ORIGINS,
-    allow_credentials=False,
-    allow_methods=["GET", "POST"],
-    allow_headers=["Content-Type"],
+    allow_origins=[
+        "https://ai-integration-frontend-seven.vercel.app",
+        "http://127.0.0.1:5500",
+        "http://localhost:5500",
+    ],
+    # If you still get blocked, change allow_origins above to ["*"]
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 _requests_by_ip: dict[str, deque[float]] = defaultdict(deque)
