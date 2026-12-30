@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#14243a">
+    <meta name="description" content="Thoughtful everyday finds, handpicked for you.">
+    <title>Shopwise — Good finds, made simple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-main">
+        <button class="menu-toggle mobile-menu" id="mobile-menu-toggle" type="button" aria-label="Open all departments">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <a class="brand" href="#" id="brand-home" aria-label="Shopwise home">
+          <span class="brand-mark">s<span>.</span></span><span class="brand-word">shopwise</span>
+        </a>
+        <div class="delivery-note"><span class="delivery-pin">⌖</span><span>Thoughtful finds<br><strong>delivered with care</strong></span></div>
+        <form class="search-bar" id="search-form" role="search">
+          <label class="sr-only" for="search-input">Search products</label>
+          <input id="search-input" type="search" placeholder="Search for something good..." autocomplete="off">
+          <button type="submit" aria-label="Search products"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.1 4.1"/></svg></button>
+        </form>
+        <div class="header-actions">
+          <button class="header-action account-button" id="account-toggle" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.7-3.6 3.3-5.4 7.2-5.4s6.5 1.8 7.2 5.4"/></svg>
+            <span><small id="account-greeting">Hello, sign in</small><strong>Account</strong></span>
+          </button>
+          <button class="header-action cart-button" id="cart-toggle" type="button" aria-label="Open your shopping bag">
+            <span class="cart-icon-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.5L21 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg><b id="cart-count">0</b></span>
+            <span><small>Your</small><strong>Bag</strong></span>
+          </button>
+        </div>
+      </div>
+      <nav class="category-nav" aria-label="Shop categories">
+        <button class="all-toggle" id="all-toggle" type="button" aria-expanded="false" aria-controls="all-sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><strong>All</strong></button>
+        <div class="category-tabs" id="category-tabs">
+          <button class="nav-link active" data-category="All">All finds</button>
+          <button class="nav-link" data-category="Electronics">Electronics</button>
+          <button class="nav-link" data-category="Fashion">Fashion</button>
+          <button class="nav-link" data-category="Home">Home</button>
+          <button class="nav-link" data-category="Appliances">Appliances</button>
+          <button class="nav-link" data-category="Accessories">Accessories</button>
+          <span class="nav-indicator" aria-hidden="true"></span>
+        </div>
+        <button class="nav-link ai-nav-link" id="nav-assistant"><span class="sparkle">✳</span> Shop with AI</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero reveal-section">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR EVERYDAY, ELEVATED</span>
+          <h1>Good finds.<br><em>Better days.</em></h1>
+          <p>Considered essentials and little upgrades, chosen to make the everyday feel a bit more special.</p>
+          <button class="primary-button" id="explore-button">Explore the collection <span>→</span></button>
+          <div class="hero-proof"><div class="avatar-stack"><i>J</i><i>M</i><i>A</i></div><span>Loved by <strong>2,400+</strong> happy shoppers</span></div>
+        </div>
+        <div class="hero-art" aria-label="Featured everyday items">
+          <div class="hero-image-main"></div><div class="hero-image-small"></div>
+          <div class="floating-note"><span>✳</span><div><strong>Little things,</strong><br>picked with purpose.</div></div><div class="hero-sun"></div>
+        </div>
+        <div class="hero-index"><span>01</span> / CURATED FOR YOU</div>
+      </section>
+
+      <section class="benefits reveal-section" aria-label="Shopping benefits">
+        <div><span class="benefit-icon">✳</span><p><strong>Good things, chosen well</strong><small>Thoughtful picks only</small></p></div>
+        <div><span class="benefit-icon">♡</span><p><strong>Made for real life</strong><small>Useful, beautiful, lasting</small></p></div>
+        <div><span class="benefit-icon">↗</span><p><strong>A little more personal</strong><small>Find your next favorite</small></p></div>
+      </section>
+
+      <section class="deals-section reveal-section" aria-label="Shop collections">
+        <div class="deals-heading"><div><span class="eyebrow muted-eyebrow">A GOOD PLACE TO START</span><h2>Today's little <em>discoveries.</em></h2></div><span class="deals-note">A few ideas for your next good find <span>✳</span></span></div>
+        <div class="promo-grid">
+          <button class="promo-card promo-under" data-promo="under-100"><span class="promo-kicker">A LITTLE TREAT</span><strong>Finds under <em>$100</em></strong><span>Small upgrades, lovely prices <b>→</b></span></button>
+          <button class="promo-card promo-tech" data-promo="Electronics"><span class="promo-kicker">MAKE ROOM FOR WONDER</span><strong>Electronics<br>upgrades</strong><span>Smart picks for every day <b>→</b></span></button>
+          <button class="promo-card promo-home" data-promo="Home"><span class="promo-kicker">SLOW DOWN, SETTLE IN</span><strong>Home<br>essentials</strong><span>Make your space feel yours <b>→</b></span></button>
+        </div>
+      </section>
+
+      <section class="collection-section reveal-section" id="collection">
+        <div class="section-heading">
+          <div><span class="eyebrow muted-eyebrow">THE GOOD STUFF</span><h2>Made for your <em>everyday.</em></h2></div>
+          <div class="collection-controls"><span id="result-count">Loading picks...</span><label class="sr-only" for="sort-select">Sort products</label><select id="sort-select"><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating">Top rated</option></select></div>
+        </div>
+        <div class="category-chips" id="category-chips" aria-label="Filter by category"></div>
+        <div class="active-filter-row hidden" id="active-filter-row"><span id="active-filter-label"></span><button id="clear-filters" type="button">Clear filters <span>×</span></button></div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="load-more-wrap"><span id="grid-sentinel" aria-hidden="true"></span><button class="secondary-button hidden" id="load-more" type="button">Load more products <span>↓</span></button></div>
+        <div class="empty-state hidden" id="empty-state"><span>⌕</span><h3>No finds just yet</h3><p>Try another search or browse all of our picks.</p><button class="text-button" id="empty-clear-filters" type="button">Clear filters →</button></div>
+      </section>
+
+      <section class="assistant-banner reveal-section">
+        <div class="banner-symbol">✳</div><div><span class="eyebrow">A LITTLE HELP, HUMAN-ISH</span><h2>Not sure what you're looking for?</h2><p>Tell our shopping assistant what matters to you. We'll find a good place to start.</p></div>
+        <button class="secondary-button" id="banner-assistant">Find my perfect pick <span>→</span></button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" id="footer-home"><span class="brand-mark">s<span>.</span></span><span class="brand-word">shopwise</span></a>
+      <p>Good finds for the way you live.</p><span>© 2025 Shopwise. A little more thoughtful.</span>
+    </footer>
+
+    <div class="drawer-scrim hidden" id="drawer-scrim"></div>
+    <aside class="side-drawer all-sidebar" id="all-sidebar" aria-label="All departments" aria-hidden="true">
+      <div class="sidebar-header"><a class="brand sidebar-brand" href="#" tabindex="-1"><span class="brand-mark">s<span>.</span></span><span class="brand-word">shopwise</span></a><button class="close-button" data-close-drawer aria-label="Close departments">×</button></div>
+      <div class="sidebar-welcome"><span class="eyebrow">YOUR NEXT GOOD FIND</span><h2>Shop your<br><em>way.</em></h2></div>
+      <div class="sidebar-content">
+        <section class="sidebar-group"><h3>Trending</h3><button data-trend="bestsellers">Bestsellers <span>→</span></button><button data-trend="new">New releases <span>→</span></button></section>
+        <section class="sidebar-group"><h3>Shop by category</h3><button data-category="Electronics">Electronics <span>→</span></button><button data-category="Fashion">Fashion <span>→</span></button><button data-category="Home">Home <span>→</span></button><button data-category="Appliances">Appliances <span>→</span></button><button data-category="Accessories">Accessories <span>→</span></button></section>
+        <section class="sidebar-group"><h3>Account & help</h3><button id="sidebar-account">Your account <span>→</span></button><button id="sidebar-wishlist">Your wishlist <span>→</span></button><button id="sidebar-assistant">Ask the shopping guide <span>→</span></button></section>
+      </div>
+    </aside>
+
+    <aside class="side-drawer cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+      <div class="drawer-header"><div><span class="eyebrow muted-eyebrow">YOUR EDIT</span><h2>Your bag <span id="drawer-cart-count">(0)</span></h2></div><button class="close-button" data-close-drawer aria-label="Close bag">×</button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty"><svg viewBox="0 0 120 110" aria-hidden="true"><path d="M25 34h70l-7 57H32z" fill="#f4eee5" stroke="#aeb6bb" stroke-width="2"/><path d="M43 39v-8a17 17 0 0 1 34 0v8" fill="none" stroke="#aeb6bb" stroke-width="3" stroke-linecap="round"/><path d="M48 64h24" stroke="#e58d60" stroke-width="3" stroke-linecap="round"/><circle cx="92" cy="28" r="12" fill="#f7e6d8"/><path d="M92 22v12m-6-6h12" stroke="#d98052" stroke-width="2" stroke-linecap="round"/></svg><h3>Your bag is taking a breather.</h3><p>Find something lovely to bring it back to life.</p><button class="text-button" id="continue-shopping">Explore the collection →</button></div>
+      <div class="cart-summary hidden" id="cart-summary"><div><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div><small>Shipping and taxes calculated at checkout.</small><button type="button" class="primary-button checkout-button" id="checkout-button">Continue to checkout <span>→</span></button><p class="demo-note">Secure demo checkout · No payment required</p></div>
+    </aside>
+
+    <aside class="side-drawer chat-drawer" id="chat-drawer" aria-label="Shopwise shopping assistant" aria-hidden="true">
+      <div class="chat-top"><div class="assistant-avatar">✳</div><div><strong>Your Shopwise guide</strong><small><span></span> Here to help you find a good one</small></div><button class="close-button" data-close-drawer aria-label="Close assistant">×</button></div>
+      <div class="chat-intro" id="chat-intro"><span class="intro-sparkle">✳</span><h2>Let's find your<br><em>next favorite.</em></h2><p>Tell me what you're shopping for, what matters to you, or how much you'd like to spend. Prices are shown in USD.</p><div class="quick-prompts"><button>Find headphones under $150</button><button>Compare top-rated home picks</button><button>I need a thoughtful gift</button></div></div>
+      <div class="chat-messages hidden" id="chat-messages" aria-live="polite"></div>
+      <form class="chat-form" id="chat-form"><label class="sr-only" for="chat-input">Message the shopping assistant</label><textarea id="chat-input" rows="1" maxlength="1000" placeholder="Ask me anything about our picks..."></textarea><button type="submit" aria-label="Send message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 14-7-4 14-3-6zM12 13l7-8"/></svg></button><small>AI can make mistakes. Product details are from our catalog.</small></form>
+    </aside>
+    <button class="assistant-fab" id="assistant-fab" type="button" aria-label="Open AI shopping assistant"><span>✳</span><small>Ask Shopwise</small></button>
+
+    <dialog class="glass-dialog product-dialog" id="product-dialog" aria-labelledby="detail-title">
+      <button class="dialog-close" data-close-dialog aria-label="Close product details">×</button>
+      <div class="product-detail" id="product-detail"></div>
+    </dialog>
+    <dialog class="glass-dialog account-dialog" id="account-dialog" aria-labelledby="account-title">
+      <button class="dialog-close" data-close-dialog aria-label="Close account">×</button>
+      <div class="account-content">
+        <span class="eyebrow">A MORE PERSONAL SHOP</span><h2 id="account-title">Welcome to <em>your place.</em></h2>
+        <div class="account-panel" id="signed-out-panel">
+          <div class="account-tabs" role="tablist" aria-label="Account access"><button class="account-tab active" id="signin-tab" role="tab" aria-selected="true" aria-controls="account-form" data-mode="signin">Sign in</button><button class="account-tab" id="signup-tab" role="tab" aria-selected="false" aria-controls="account-form" data-mode="signup">Create account</button></div>
+          <form id="account-form">
+            <label for="account-name">Your name</label><input id="account-name" name="name" autocomplete="name" placeholder="e.g. Alex" required maxlength="40">
+            <label for="account-email">Email address</label><input id="account-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <button class="primary-button account-submit" type="submit" id="account-submit">Continue <span>→</span></button>
+            <p class="form-note">Demo account · Your name stays on this device.</p>
+          </form>
+        </div>
+        <div class="account-panel signed-in-panel hidden" id="signed-in-panel">
+          <div class="signed-in-welcome"><span class="profile-avatar" id="profile-avatar">S</span><div><strong id="profile-name">Shopper</strong><small>Your Shopwise account</small></div></div>
+          <button class="account-link" id="orders-link">Your orders <span>→</span></button><button class="account-link" id="wishlist-link">Wishlist / Favorites <span>→</span></button><button class="account-link signout-link" id="signout-link">Sign out <span>↗</span></button>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="glass-dialog checkout-dialog" id="checkout-dialog" aria-label="Checkout">
+      <button class="dialog-close" data-close-dialog aria-label="Close checkout">×</button>
+      <div class="checkout-content" id="checkout-content"></div>
+    </dialog>
+    <dialog class="glass-dialog orders-dialog" id="orders-dialog" aria-labelledby="orders-title">
+      <button class="dialog-close" data-close-dialog aria-label="Close orders">×</button>
+      <div class="orders-content" id="orders-content"></div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
